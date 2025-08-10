@@ -1,0 +1,2 @@
+(base) PS E:\rc\C\8.10>  & 'c:\Users\31824\.vscode\extensions\ms-vscode.cpptools-1.26.3-win32-x64\debugAdapters\bin\WindowsDebugLauncher.exe' '--stdin=Microsoft-MIEngine-In-f5iqkutf.kel' '--stdout=Microsoft-MIEngine-Out-3kkkz3fz.pdv' '--stderr=Microsoft-MIEngine-Error-ddhrsj1a.fy1' '--pid=Microsoft-MIEngine-Pid-q2kwsdq0.ke1' '--dbgExe=E:\rc\vscode gcc\mingw64\bin\gdb.exe' '--interpreter=mi' 
+出队结果是0 1 2 

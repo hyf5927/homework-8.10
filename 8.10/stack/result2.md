@@ -1,0 +1,3 @@
+(base) PS E:\rc\C\8.10>  & 'c:\Users\31824\.vscode\extensions\ms-vscode.cpptools-1.26.3-win32-x64\debugAdapters\bin\WindowsDebugLauncher.exe' '--stdin=Microsoft-MIEngine-In-2kmvnihd.jzv' '--stdout=Microsoft-MIEngine-Out-0wt4q2yg.4vk' '--stderr=Microsoft-MIEngine-Error-wda4ikgd.qri' '--pid=Microsoft-MIEngine-Pid-u41wgr3z.koo' '--dbgExe=E:\rc\vscode gcc\mingw64\bin\gdb.exe' '--interpreter=mi' 
+250
+250.25
